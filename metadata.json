@@ -1,0 +1,7 @@
+{
+  "name": "AI Career Skill-Gap Analyzer",
+  "description": "Analyze the gap between your skills and your target IT career, then follow an AI-guided personalized learning roadmap.",
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
